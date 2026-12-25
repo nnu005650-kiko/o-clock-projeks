@@ -14,17 +14,5 @@
     "expiredDate": "4764-07-12",
     "lastSend": 1786850025251,
     "pairId": "E881E8B26E4406D7"
-  },
-  {
-    "username": "ramz",
-    "password": "ramz2005",
-    "role": "reseller",
-    "expiredDate": "4764-07-13",
-    "usageLog": {
-      "count": 1,
-      "month": "2026-08"
-    },
-    "lastSend": 1787124840106,
-    "pairId": "7E635C3A68132A67"
   }
 ]
