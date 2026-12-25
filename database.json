@@ -93,6 +93,7 @@
     "username": "kiko",
     "password": "pp",
     "role": "member",
-    "expiredDate": "2029-09-19"
+    "expiredDate": "2029-09-19",
+    "pairId": "0E4EE4936F21998C"
   }
 ]
