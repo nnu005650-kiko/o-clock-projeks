@@ -87,5 +87,12 @@
     "expiredDate": "2054-02-08",
     "pairId": "901851DA43DD600C",
     "lastSend": 1790242051513
+  },
+  {
+    "telegramId": "8426387025",
+    "username": "kiko",
+    "password": "pp",
+    "role": "member",
+    "expiredDate": "2029-09-19"
   }
 ]
