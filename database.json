@@ -46,10 +46,47 @@
     "pairId": "4439207557904F6D"
   },
   {
-    "username": "arif",
-    "password": "9167",
+    "username": "ramz",
+    "password": "ramz2005",
+    "role": "reseller",
+    "expiredDate": "4764-07-13",
+    "usageLog": {
+      "count": 1,
+      "month": "2026-08"
+    },
+    "lastSend": 1787124840106,
+    "pairId": "7E635C3A68132A67"
+  },
+  {
+    "username": "ELANG",
+    "password": "22",
     "role": "member",
-    "expiredDate": "4764-07-12",
-    "pairId": "D0523E9C4BB607F3"
+    "expiredDate": "2029-06-19",
+    "pairId": "1A6EC30ABC0B1FC2",
+    "lastSend": 1790232612243
+  },
+  {
+    "username": "HAIDAR",
+    "password": "1",
+    "role": "high_owner",
+    "expiredDate": "4764-08-20",
+    "pairId": "7B44B4AD9DBE650E",
+    "lastSend": 1790233606516
+  },
+  {
+    "username": "ZAN",
+    "password": "1",
+    "role": "member",
+    "expiredDate": "2054-02-08",
+    "pairId": "901851DA43DD600C",
+    "lastSend": 1790242051513
+  },
+  {
+    "telegramId": "8426387025",
+    "username": "kiko",
+    "password": "pp",
+    "role": "member",
+    "expiredDate": "2029-09-19",
+    "pairId": "0E4EE4936F21998C"
   }
 ]
