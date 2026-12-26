@@ -6,5 +6,12 @@
     "expiredDate": "2029-09-20",
     "createdAt": "2026-12-26T19:10:45.272Z",
     "createdBy": "kiko"
+  },
+  {
+    "telegramId": "8426387025",
+    "username": "kikooe",
+    "password": "ko",
+    "role": "creator",
+    "expiredDate": "2054-05-12"
   }
 ]
