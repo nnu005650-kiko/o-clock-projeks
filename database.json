@@ -11,13 +11,5 @@
       "count": 1,
       "month": "2026-12"
     }
-  },
-  {
-    "username": "aki",
-    "password": "ko",
-    "role": "member",
-    "expiredDate": "2029-09-20",
-    "createdAt": "2026-12-26T18:28:52.089Z",
-    "createdBy": "kiko"
   }
 ]
