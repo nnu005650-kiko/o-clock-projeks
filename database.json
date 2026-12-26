@@ -1,18 +1,5 @@
 [
   {
-    "telegramId": "8426387025",
-    "username": "kiko",
-    "password": "ko",
-    "role": "high_owner",
-    "expiredDate": "2054-05-12",
-    "pairId": "AA3A37BF20BE73C6",
-    "lastSend": 1798309679266,
-    "usageLog": {
-      "count": 2,
-      "month": "2026-12"
-    }
-  },
-  {
     "username": "kikoe",
     "password": "tes",
     "role": "moderator",
