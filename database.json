@@ -6,6 +6,18 @@
     "role": "high_owner",
     "expiredDate": "2054-05-12",
     "pairId": "AA3A37BF20BE73C6",
-    "lastSend": 1798309679266
+    "lastSend": 1798309679266,
+    "usageLog": {
+      "count": 1,
+      "month": "2026-12"
+    }
+  },
+  {
+    "username": "aki",
+    "password": "ko",
+    "role": "member",
+    "expiredDate": "2029-09-20",
+    "createdAt": "2026-12-26T18:28:52.089Z",
+    "createdBy": "kiko"
   }
 ]
