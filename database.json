@@ -8,11 +8,30 @@
     "createdBy": "kiko"
   },
   {
+    "username": "kiko",
+    "password": "ko",
+    "role": "staff",
+    "expiredDate": "2029-09-21",
+    "createdAt": "2026-12-27T22:29:21.161Z",
+    "createdBy": "kikooe",
+    "usageLog": {
+      "count": 1,
+      "month": "2026-12"
+    }
+  },
+  {
     "username": "kikonjir",
     "password": "ko",
     "role": "ceo",
     "expiredDate": "2027-04-05",
     "createdAt": "2026-12-27T22:33:06.689Z",
     "createdBy": "kiko"
+  },
+  {
+    "telegramId": "8426387025",
+    "username": "kikooe",
+    "password": "ko",
+    "role": "high_owner",
+    "expiredDate": "2054-05-16"
   }
 ]
