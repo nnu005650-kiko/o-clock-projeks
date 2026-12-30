@@ -18,13 +18,5 @@
       "count": 1,
       "month": "2026-12"
     }
-  },
-  {
-    "username": "kikonjir",
-    "password": "ko",
-    "role": "ceo",
-    "expiredDate": "2027-04-05",
-    "createdAt": "2026-12-27T22:33:06.689Z",
-    "createdBy": "kiko"
   }
 ]
