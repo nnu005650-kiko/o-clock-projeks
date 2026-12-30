@@ -1,13 +1,5 @@
 [
   {
-    "username": "kikoe",
-    "password": "tes",
-    "role": "moderator",
-    "expiredDate": "2029-09-20",
-    "createdAt": "2026-12-26T19:10:45.272Z",
-    "createdBy": "kiko"
-  },
-  {
     "username": "kiko",
     "password": "ko",
     "role": "staff",
